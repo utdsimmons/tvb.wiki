@@ -32,14 +32,14 @@ The graphic workflow are presented below:
 In the simulation part, the most important part is to set up all the parameters correctly in tvb **simulator** panel. I highlighted all the parameters that needs to change in the graphs below:
 
 * 1 choose Simulator at the bottom of the panel
-* 2 New simulation core (session name): conn_66
-* 3 long-range connectivity: Connectivity 66
-* 4 α: 0.001
-* 5 conduction speed: 10
-* 6 local dynamic model: stefanescu-Jirsa 3D model
-* 7 Integration scheme: stochastic Heun
-* 8 d: 0.00001
-* 9 Monitor: Raw Recording
+* 2 **New simulation core** (session name): conn_66
+* 3 **long-range connectivity**: Connectivity 66
+* 4 **α**: 0.001
+* 5 **conduction speed**: 10
+* 6 **local dynamic model**: stefanescu-Jirsa 3D model
+* 7 **Integration scheme**: stochastic Heun
+* 8 **d**: 0.00001
+* 9 **Monitor**: Raw Recording
 * 10 run the simulation
 
 ![step2.1](https://raw.githubusercontent.com/yilewang/ML_biomarkers/master/step.2.1.png)
