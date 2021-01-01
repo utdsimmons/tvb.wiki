@@ -14,3 +14,4 @@ The structure of the script is
 * 8) run simulation again
 * 9) visualization
 
+It is worth noting that this testing ipynb is designed to conduct a single case simulation. In real project, I will generally run simulation for hundreds of subjects with their connectivity data.
