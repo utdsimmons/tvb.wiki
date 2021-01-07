@@ -48,7 +48,7 @@ In the simulation part, the most important part is to set up all the parameters 
 
 ![step2.3](https://raw.githubusercontent.com/yilewang/ML_biomarkers/master/step.2.3.png)
 
-### 3. <u>Visualization and signs</u>
+### 3. <u>Visualization and Time Usage</u>
 
 After simulation, generally we will see a green sign in the left panel, which indicates that all the simulation process are successfully done. Besides, we can also check the right panel, which will display the simulated time-series signals from each brain region. We can also check the processing time by click the simulation history on the left side of the panel. 
 
